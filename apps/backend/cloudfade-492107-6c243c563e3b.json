@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cloudfade-492107",
+  "private_key_id": "6c243c563e3b39f2c11237d61c247cfe31a7bd1d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC21VB0e3dJiorM\n7Y4y/BnB0U/luw9OZAIt8QQda7Fp6M7uxIfxOBlSMZ2/ByU/YC0zPShYkS9BPj0j\ncV54yGppPacufM9Ea5C2DPrTtWTKNbyQR2+xVy+/+i7L9ieNda+wqfVOyHTP80jX\nshMD2g749FOe3r0iChdLrzuxxjkbZmvUzhSpZC4ZrvYkGNuSnfzsjkKTwzOAMZgD\nzLIkpRqFcBX96svRaGheCFubjDVxPa6myL0+4hZo8R9OEoLiUnCVF4wTrUHcjVlR\n1EuvAcNyuOld1QFftNhR8fCNCKxeeNCqvLgB9MLIybgjlwPxGFTW3IfkS3OgJrFP\nwucFo5uBAgMBAAECggEABEG40vrG6bWUirXjMCkHbn2cPG8w/t8RipadxROV+K8c\nwO60HY0epc0Vl6DSdgRxY6EtDcwqNfzSzpRGofhEkKOzVJU/pspRqbNpVEGDvGN+\nOuZhjCxJUSZsLX/TJut9BizG0yk+nagpONW4CfMV6Hzub3ikcvpE1ZRvBty5xVCr\nLeLUEbkSIvvmMmo3zRFGzd13WiXSDj6BiBbT2geJnncF7yii1Tn86yvuCWPUD/LG\nZob9ITFEDV01tY7EpwSM55cou5Vr0rboHZSShd2+Qa5GKyIJP7BMq0fni9Kx096s\nPzDvxS8Aa7eJRVN2lrnCmARps6hy4uoUJk3uFqBi6wKBgQDw2NoRjANe0fsQL4wo\nJXCm68peiJD9jZ8YKY3kaD9ad8f8gj3b3ogVdpDSBV8zIU5ylmTlIJ21mOF2anUf\n4SEAoofAtcH1/e5bfD3rXSSui9OK05G/PpLy+pmKQYU70m3BYYGRA0KexHaqcBbx\nD9IagvfAs2tmYx+0YtteTQMV2wKBgQDCVhOBf49rXA29lILu/tKXDH4AzGP6fNaZ\nQTpsZKsoNu8WEa87TcH1tIQdHvb+J8BPco7onSbyuqdRZ4T3xmi7nozxoqBCerL8\nTG0OylbBY7640d6HKPQzUO3yLtbMs6qfywD+/ON6Rgtb2j7Zxq3VI7ZoKUWiIrhY\nftRJH8lI0wKBgE8m1TPjEdB9rcb5+VPQSh9xakZ7Fztc6aYlMe6YnAl9SAoiO3Yg\nwhRbrOh4v3qsPX3HE02B1JKztZUXE3rwn8n3oCmjEiVn2IfUYv0Q1VdPuKvtL/7r\n75tO5FrdgY3RcCSXiN9BdQl8g4sr3z5F9sSjugxoaqlxdh/wRSvOn271AoGASt1c\nEFQyzPoedP0kX6udNwFh/S7ACTxUc5+0QROa+BgJjOftKJxw7xXGm21VW1228SRB\nt4zq9zE+ydZmXAl8SWLwCxpKQLICB73teXgrab7iN1LqNglp4eb4c4blyuAgCATt\nck272Fvpfk4aTk0CpIxodcIIiEh12emqIC11nm8CgYAIsuqhV5D+XRmZloJbMQR6\nEAkbhS+7DGFahWXr/KId4IgfpOD4Y4ytckJIJqgAHaBD20dDhc5/ENdXBHWePAc2\nKDN+64OeYTA7XU/MnsDoYjY8kxdXP/NYYtbnramJw64AsJ2vZH5B3x/LEbBtpxQn\n+HHDE2TedTkFHF9x6VZPcQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "cloudfade-sa@cloudfade-492107.iam.gserviceaccount.com",
+  "client_id": "110354541994685560732",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cloudfade-sa%40cloudfade-492107.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

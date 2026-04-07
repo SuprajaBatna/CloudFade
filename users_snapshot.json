@@ -1,0 +1,32 @@
+[
+  {
+    "id": "0524dbc8-d374-43ef-b552-e0a77e0eeba5",
+    "email": "admin@cloudfade.com",
+    "password": "$2b$10$CROntXH7FlfMgIxx9P2x/e5IcB0vo0hpetpFjkjemtpO.2dFtqg.G",
+    "firstName": "System",
+    "lastName": "Administrator",
+    "role": "ADMIN",
+    "createdAt": "2026-03-23T13:49:29.481Z",
+    "updatedAt": "2026-03-23T13:49:29.481Z"
+  },
+  {
+    "id": "eb56484f-5951-4d28-89e7-6ba7af57519d",
+    "email": "user@cloudfade.com",
+    "password": "$2b$10$CROntXH7FlfMgIxx9P2x/e5IcB0vo0hpetpFjkjemtpO.2dFtqg.G",
+    "firstName": "Standard",
+    "lastName": "User",
+    "role": "USER",
+    "createdAt": "2026-03-23T13:49:31.606Z",
+    "updatedAt": "2026-03-23T13:49:31.606Z"
+  },
+  {
+    "id": "ba97d1f8-106b-4c83-b8a4-677e24afdf3f",
+    "email": "provider@cloudfade.com",
+    "password": "$2b$10$CROntXH7FlfMgIxx9P2x/e5IcB0vo0hpetpFjkjemtpO.2dFtqg.G",
+    "firstName": "AWS",
+    "lastName": "Representative",
+    "role": "CLOUD_PROVIDER",
+    "createdAt": "2026-03-23T13:49:32.403Z",
+    "updatedAt": "2026-03-23T13:49:32.403Z"
+  }
+]

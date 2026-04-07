@@ -1,0 +1,88 @@
+2026-03-12T06:56:46.458357Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2026-03-12T06:56:46.588834Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2026-03-12T06:56:46.591633Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T06:56:46.674092Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie")}
+2026-03-12T06:56:46.674120Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T06:56:46.708086Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2026-03-12T06:56:51.586203Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\2.cookie"), AnchoredSystemPathBuf(".turbo\\daemon\\811cc76923cebf8c-turbo.log.2026-03-12")}
+2026-03-12T06:56:51.586241Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T06:56:51.680867Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\shared-types\\.turbo\\turbo-build.log")}
+2026-03-12T06:56:51.680954Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@repo/shared-types"), path: AnchoredSystemPathBuf("packages\\shared-types") }}))
+2026-03-12T06:56:55.682870Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\shared-types\\dist\\index.d.ts.map"), AnchoredSystemPathBuf("packages\\shared-types\\dist\\index.js")}
+2026-03-12T06:56:55.682902Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@repo/shared-types"), path: AnchoredSystemPathBuf("packages\\shared-types") }}))
+2026-03-12T06:56:55.754635Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-03-12T06:56:55.780644Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\shared-types\\dist\\index.d.ts")}
+2026-03-12T06:56:55.780670Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@repo/shared-types"), path: AnchoredSystemPathBuf("packages\\shared-types") }}))
+2026-03-12T06:56:55.780713Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-03-12T06:56:55.888274Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\5.cookie"), AnchoredSystemPathBuf("apps\\frontend\\.turbo\\turbo-build.log"), AnchoredSystemPathBuf("packages\\shared-types\\.turbo\\turbo-build.log"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo\\fd751a85758b7335-meta.json"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo\\fd751a85758b7335.tar.zst"), AnchoredSystemPathBuf(".turbo\\cookies\\3.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\4.cookie"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo"), AnchoredSystemPathBuf("apps\\backend\\.turbo\\turbo-build.log")}
+2026-03-12T06:56:55.888418Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("frontend"), path: AnchoredSystemPathBuf("apps\\frontend") }, WorkspacePackage { name: Other("backend"), path: AnchoredSystemPathBuf("apps\\backend") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@repo/shared-types"), path: AnchoredSystemPathBuf("packages\\shared-types") }}))
+2026-03-12T06:57:05.782217Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2026-03-12T06:57:05.782253Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T06:57:06.980092Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\backend\\.turbo\\turbo-build.log")}
+2026-03-12T06:57:06.980118Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("backend"), path: AnchoredSystemPathBuf("apps\\backend") }}))
+2026-03-12T06:57:07.176175Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\6.cookie"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo"), AnchoredSystemPathBuf("apps\\backend\\.turbo\\turbo-build.log"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo\\9715b8ea2793fbf9-meta.json"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo\\9715b8ea2793fbf9.tar.zst")}
+2026-03-12T06:57:07.176221Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("backend"), path: AnchoredSystemPathBuf("apps\\backend") }}))
+2026-03-12T06:57:07.176346Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-03-12T06:57:16.586878Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\frontend\\dist\\assets\\index-35575438.js"), AnchoredSystemPathBuf("apps\\frontend\\dist\\assets\\index-3e460b21.css"), AnchoredSystemPathBuf("apps\\frontend\\dist\\index.html"), AnchoredSystemPathBuf("apps\\frontend\\dist\\assets"), AnchoredSystemPathBuf("apps\\frontend\\dist")}
+2026-03-12T06:57:16.586967Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("frontend"), path: AnchoredSystemPathBuf("apps\\frontend") }}))
+2026-03-12T06:57:16.883150Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\frontend\\dist\\assets"), AnchoredSystemPathBuf("apps\\frontend\\dist\\index.html"), AnchoredSystemPathBuf("apps\\frontend\\dist\\assets\\index-3e460b21.css"), AnchoredSystemPathBuf("apps\\frontend\\dist"), AnchoredSystemPathBuf("apps\\frontend\\dist\\assets\\index-35575438.js")}
+2026-03-12T06:57:16.883177Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("frontend"), path: AnchoredSystemPathBuf("apps\\frontend") }}))
+2026-03-12T06:57:17.121720Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\7.cookie"), AnchoredSystemPathBuf("apps\\frontend\\.turbo\\turbo-build.log"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo\\fcb556a306cd1753-meta.json"), AnchoredSystemPathBuf("node_modules\\.cache\\turbo\\fcb556a306cd1753.tar.zst")}
+2026-03-12T06:57:17.121744Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("frontend"), path: AnchoredSystemPathBuf("apps\\frontend") }}))
+2026-03-12T06:57:17.121815Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-03-12T06:57:42.377702Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\backend.Dockerfile")}
+2026-03-12T06:57:42.377733Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T06:57:42.473473Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\backend.Dockerfile")}
+2026-03-12T06:57:42.473772Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T06:58:03.774896Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\frontend.Dockerfile")}
+2026-03-12T06:58:03.774929Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:02:08.907522Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("temp-docker-build-error.log")}
+2026-03-12T07:02:08.913923Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:02:11.287794Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("temp-docker-build-error.log")}
+2026-03-12T07:02:11.287827Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:02:11.686919Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("temp-docker-build-error.log")}
+2026-03-12T07:02:11.686945Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:02:12.080125Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("temp-docker-build-error.log")}
+2026-03-12T07:02:12.080155Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:02:30.484253Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("temp-docker-build-error.log")}
+2026-03-12T07:02:30.484352Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:03:06.877708Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\backend.Dockerfile")}
+2026-03-12T07:03:06.877754Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:10:15.853276Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\volume")}
+2026-03-12T07:10:15.866307Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:10:17.593422Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker")}
+2026-03-12T07:10:17.593473Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:10:36.179033Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\volume\\logs")}
+2026-03-12T07:10:36.179075Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:11:14.598463Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\volume\\lib"), AnchoredSystemPathBuf("docker\\volume\\cache"), AnchoredSystemPathBuf("docker\\volume\\tmp"), AnchoredSystemPathBuf("docker\\volume")}
+2026-03-12T07:11:14.598538Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:11:16.481716Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\volume\\cache\\machine.json"), AnchoredSystemPathBuf("docker\\volume")}
+2026-03-12T07:11:16.481930Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:11:16.977274Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\volume\\cache")}
+2026-03-12T07:11:16.977294Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:11:17.086665Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\volume\\cache\\server.test.pem"), AnchoredSystemPathBuf("docker\\volume\\cache")}
+2026-03-12T07:11:17.086721Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:11:17.190668Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\volume\\cache\\server.test.pem.crt"), AnchoredSystemPathBuf("docker\\volume\\cache\\server.test.pem.key"), AnchoredSystemPathBuf("docker\\volume\\cache")}
+2026-03-12T07:11:17.190691Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:13:29.288726Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\temp-backend-logs.log"), AnchoredSystemPathBuf("docker")}
+2026-03-12T07:13:29.288782Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:13:29.685748Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\temp-backend-logs.log")}
+2026-03-12T07:13:29.685768Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:14:21.584552Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("read_logs.js")}
+2026-03-12T07:14:21.584604Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:14:21.678776Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("read_logs.js")}
+2026-03-12T07:14:21.678808Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:15:20.787749Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("read_logs2.js")}
+2026-03-12T07:15:20.787791Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:15:39.646900Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\raw_backend.log")}
+2026-03-12T07:15:39.647088Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:15:39.678150Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker")}
+2026-03-12T07:15:39.678205Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:15:40.483022Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\raw_backend.log")}
+2026-03-12T07:15:40.483048Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:16:33.283651Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker"), AnchoredSystemPathBuf("docker\\backend-error.json")}
+2026-03-12T07:16:33.283752Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-03-12T07:17:15.178497Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\backend\\prisma\\schema.prisma")}
+2026-03-12T07:17:15.179129Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("backend"), path: AnchoredSystemPathBuf("apps\\backend") }}))
+2026-03-12T07:17:53.280175Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("docker\\backend.Dockerfile")}
+2026-03-12T07:17:53.280211Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))

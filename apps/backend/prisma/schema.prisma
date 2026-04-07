@@ -1,0 +1,276 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "linux-musl-openssl-3.0.x", "linux-musl"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                 String            @id @default(uuid())
+  email              String            @unique
+  password           String
+  firstName          String
+  lastName           String
+  role               Role              @default(USER)
+  createdAt          DateTime          @default(now())
+  updatedAt          DateTime          @updatedAt
+  approvalsActioned  Approval[]        @relation("ApprovedBy")
+  approvalsRequested Approval[]        @relation("RequestedBy")
+  auditLogs          AuditLog[]
+  credentials        CloudCredential[]
+  files              StorageFile[]
+  notifications      Notification[]
+  fileRecords        FileRecord[]
+  deletionRequests   DeletionRequestNew[]
+  logs               Log[]
+}
+
+model Policy {
+  id             String          @id @default(uuid())
+  name           String
+  description    String?
+  provider       CloudProvider
+  status         PolicyStatus    @default(DRAFT)
+  rules          Json
+  createdBy      String
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+  approvals      Approval[]
+  expiryMetadata ExpiryMetadata?
+  versions       PolicyVersion[]
+}
+
+model PolicyVersion {
+  id        String   @id @default(uuid())
+  policyId  String
+  version   Int
+  rules     Json
+  createdAt DateTime @default(now())
+  policy    Policy   @relation(fields: [policyId], references: [id])
+}
+
+model Approval {
+  id          String         @id @default(uuid())
+  policyId    String
+  requestedBy String
+  approvedBy  String?
+  status      ApprovalStatus @default(PENDING)
+  comments    String?
+  requestedAt DateTime       @default(now())
+  actionedAt  DateTime?
+  approver    User?          @relation("ApprovedBy", fields: [approvedBy], references: [id])
+  policy      Policy         @relation(fields: [policyId], references: [id])
+  requester   User           @relation("RequestedBy", fields: [requestedBy], references: [id])
+}
+
+model AuditLog {
+  id          String   @id @default(uuid())
+  action      String
+  details     String
+  performedBy String
+  timestamp   DateTime @default(now())
+  resourceId  String?
+  aiInsight   String?
+  user        User     @relation(fields: [performedBy], references: [id])
+}
+
+model ExpiryMetadata {
+  id               String        @id @default(uuid())
+  policyId         String        @unique
+  expiryDate       DateTime
+  autoDelete       Boolean       @default(false)
+  notificationSent Boolean       @default(false)
+  resourceId       String
+  deletionTask     DeletionTask?
+  policy           Policy        @relation(fields: [policyId], references: [id])
+}
+
+model ExecutionLog {
+  id         String   @id @default(uuid())
+  jobId      String
+  status     String
+  output     String?
+  executedAt DateTime @default(now())
+}
+
+model CloudCredential {
+  id                 String        @id @default(uuid())
+  userId             String
+  provider           CloudProvider
+  name               String
+  accessKey          String
+  secretKeyEncrypted String
+  region             String
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+  user               User          @relation(fields: [userId], references: [id])
+}
+
+model DeletionTask {
+  id             String         @id @default(uuid())
+  expiryId       String         @unique
+  status         DeletionStatus @default(PENDING)
+  totalObjects   Int            @default(0)
+  deletedObjects Int            @default(0)
+  error          String?
+  startedAt      DateTime?
+  completedAt    DateTime?
+  expiry         ExpiryMetadata @relation(fields: [expiryId], references: [id])
+}
+
+model DeletionRequest {
+  id                  String               @id @default(uuid())
+  fileId              String
+  file                StorageFile          @relation(fields: [fileId], references: [id])
+  policyId            String?
+  userId              String
+  status              DeletionRequestStatus @default(PENDING)
+  userDecision        DeletionDecision?    
+  providerDecision    DeletionDecision?
+  explanation         String?
+  createdAt           DateTime             @default(now())
+  updatedAt           DateTime             @updatedAt
+  notifications       Notification[]
+}
+
+model Notification {
+  id                String              @id @default(uuid())
+  userId            String
+  message           String
+  deletionRequestId String?
+  status            NotificationStatus @default(UNREAD)
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+  user              User                @relation(fields: [userId], references: [id])
+  deletionRequest   DeletionRequest?    @relation(fields: [deletionRequestId], references: [id])
+}
+
+model StorageFile {
+  id               String             @id @default(uuid())
+  name             String
+  key              String             @unique
+  bucket           String
+  size             Int
+  contentType      String?
+  ownerId          String
+  expiryDate       DateTime?
+  createdAt        DateTime           @default(now())
+  updatedAt        DateTime           @updatedAt
+  owner            User               @relation(fields: [ownerId], references: [id])
+  deletionRequests DeletionRequest[]
+}
+
+enum Role {
+  ADMIN
+  USER
+  AUDITOR
+  CLOUD_PROVIDER
+}
+
+enum PolicyStatus {
+  ACTIVE
+  INACTIVE
+  ARCHIVED
+  DRAFT
+}
+
+enum ApprovalStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum CloudProvider {
+  AWS
+  AZURE
+  GCP
+}
+
+enum DeletionStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+}
+
+enum DeletionRequestStatus {
+  PENDING
+  USER_APPROVED
+  USER_REJECTED
+  PROVIDER_APPROVED
+  PROVIDER_REJECTED
+  CANCELLED
+  DELETED
+}
+
+enum DeletionDecision {
+  APPROVED
+  REJECTED
+}
+
+enum NotificationStatus {
+  UNREAD
+  READ
+}
+
+model FileRecord {
+  id          String        @id @default(uuid())
+  fileName    String
+  s3Key       String
+  userId      String
+  user        User          @relation(fields: [userId], references: [id])
+  uploadTime  DateTime      @default(now())
+  expiryTime  DateTime?
+  status      FileStatus    @default(ACTIVE)
+  provider    CloudProvider @default(AWS)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  deletionRequests DeletionRequestNew[]
+  logs             Log[]
+
+  @@map("file_records")
+}
+
+model DeletionRequestNew {
+  id        String                  @id @default(uuid())
+  fileId    String
+  file      FileRecord              @relation(fields: [fileId], references: [id])
+  userId    String
+  user      User                    @relation(fields: [userId], references: [id])
+  status    DeletionRequestStatusNew @default(PENDING)
+  reason    String?
+  createdAt DateTime                @default(now())
+
+  @@map("deletion_requests")
+}
+
+model Log {
+  id        String     @id @default(uuid())
+  action    String
+  fileId    String?
+  file      FileRecord? @relation(fields: [fileId], references: [id])
+  userId    String?
+  user      User?      @relation(fields: [userId], references: [id])
+  details   String?
+  createdAt DateTime   @default(now())
+
+  @@map("logs")
+}
+
+enum FileStatus {
+  ACTIVE
+  PENDING
+  DELETED
+}
+
+enum DeletionRequestStatusNew {
+  PENDING
+  USER_APPROVED
+  USER_REJECTED
+  PROVIDER_APPROVED
+  PROVIDER_REJECTED
+}

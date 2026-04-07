@@ -1,0 +1,224 @@
+﻿docker : time="2026-03-24T08
+:37:07+05:30" level=warning 
+msg="C:\\Users\\Dell\\Docume
+nts\\6th sem\\MINIPRO\\Cloud
+Fade\\docker\\docker-compose
+.yml: the attribute 
+`version` is obsolete, it 
+will be ignored, please 
+remove it to avoid 
+potential confusion"
+At line:1 char:1
++ docker compose -f 
+docker/docker-compose.yml 
+build backend > build_log 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (time=  
+  "2026-03-2...tial confu   
+ sion":String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+ Image docker-backend 
+Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 581B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from backend.Dockerfile
+#2 transferring dockerfile: 828B 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/node:18-alpine
+#3 DONE 0.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 176B 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [base 1/2] FROM docker.io/library/node:18-alpine@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e
+#6 resolve docker.io/library/node:18-alpine@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e 0.1s done
+#6 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 13.79kB 0.2s done
+#5 DONE 0.2s
+
+#7 [base 2/2] RUN apk add --no-cache openssl libc6-compat
+#7 CACHED
+
+#8 [prune 1/4] WORKDIR /app
+#8 CACHED
+
+#9 [prune 2/4] RUN npm install -g turbo
+#9 CACHED
+
+#10 [prune 3/4] COPY . .
+#10 DONE 0.3s
+
+#11 [prune 4/4] RUN turbo prune --scope=backend --docker
+#11 0.835  WARNING  --scope is deprecated and will be removed in a future major version. Use positional arguments instead (e.g. `turbo prune web`)
+#11 0.840 
+#11 0.840 Attention:
+#11 0.840 Turborepo now collects completely anonymous telemetry regarding usage.
+#11 0.840 This information is used to shape the Turborepo roadmap and prioritize features.
+#11 0.840 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+#11 0.840 https://turborepo.dev/docs/telemetry
+#11 0.840 
+#11 0.844 ΓÇó turbo 2.8.20
+#11 0.907 Generating pruned monorepo for backend in /app/out
+#11 0.911  - Added @repo/eslint-config
+#11 0.935  - Added @repo/shared-types
+#11 0.967  - Added @repo/typescript-config
+#11 1.136  - Added backend
+#11 DONE 1.5s
+
+#12 [builder 2/8] COPY --from=prune /app/out/json/ .
+#12 CACHED
+
+#13 [builder 3/8] COPY --from=prune /app/out/package-lock.json ./package-lock.json
+#13 CACHED
+
+#14 [builder 4/8] RUN npm install
+#14 CACHED
+
+#15 [builder 5/8] COPY --from=prune /app/out/full/ .
+#15 CACHED
+
+#16 [builder 6/8] COPY turbo.json turbo.json
+#16 CACHED
+
+#17 [builder 7/8] RUN cd apps/backend && npx prisma generate
+#17 CACHED
+
+#18 [builder 8/8] RUN npx turbo run build --filter=@repo/shared-types && npx turbo run build --filter=backend... --no-cache
+#18 3.447 
+#18 3.447 Attention:
+#18 3.447 Turborepo now collects completely anonymous telemetry regarding usage.
+#18 3.447 This information is used to shape the Turborepo roadmap and prioritize features.
+#18 3.447 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+#18 3.447 https://turbo.build/repo/docs/telemetry
+#18 3.447 
+#18 3.503 ΓÇó Packages in scope: @repo/shared-types
+#18 3.503 ΓÇó Running build in 1 packages
+#18 3.503 ΓÇó Remote caching disabled
+#18 3.638 @repo/shared-types:build: cache miss, executing 62977ce5608c5373
+#18 4.374 @repo/shared-types:build: 
+#18 4.374 @repo/shared-types:build: > @repo/shared-types@0.0.0 build
+#18 4.374 @repo/shared-types:build: > tsc
+#18 4.374 @repo/shared-types:build: 
+#18 7.543 
+#18 7.543  Tasks:    1 successful, 1 total
+#18 7.543 Cached:    0 cached, 1 total
+#18 7.543   Time:    4.083s 
+#18 7.543 
+#18 9.286 ΓÇó Packages in scope: @repo/eslint-config, @repo/shared-types, @repo/typescript-config, backend
+#18 9.286 ΓÇó Running build in 4 packages
+#18 9.286 ΓÇó Remote caching disabled
+#18 9.308 @repo/shared-types:build: cache hit, replaying logs 62977ce5608c5373
+#18 9.308 @repo/shared-types:build: 
+#18 9.308 @repo/shared-types:build: > @repo/shared-types@0.0.0 build
+#18 9.308 @repo/shared-types:build: > tsc
+#18 9.308 @repo/shared-types:build: 
+#18 9.311 backend:build: cache miss, executing 30b516e20a79e479
+#18 9.615 backend:build: 
+#18 9.615 backend:build: > backend@0.0.1 build
+#18 9.615 backend:build: > nest build
+#18 9.615 backend:build: 
+#18 19.80 backend:build: [96msrc/processors/file-expiry.processor.ts[0m:[93m56[0m:[93m78[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type 'unknown'.
+#18 19.80 backend:build: 
+#18 19.80 backend:build: [7m56[0m             this.logger.error(`Failed to auto-delete file ${fileId}: ${error.message}`);
+#18 19.80 backend:build: [7m  [0m [91m                                                                             ~~~~~~~[0m
+#18 19.80 backend:build: [96msrc/services/s3.service.ts[0m:[93m58[0m:[93m93[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type 'unknown'.
+#18 19.80 backend:build: 
+#18 19.80 backend:build: [7m58[0m             this.logger.error(`Error listing objects from S3 bucket ${this.bucket}: ${error.message}`);
+#18 19.80 backend:build: [7m  [0m [91m                                                                                            ~~~~~~~[0m
+#18 19.80 backend:build: [96msrc/services/s3.service.ts[0m:[93m75[0m:[93m70[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type 'unknown'.
+#18 19.80 backend:build: 
+#18 19.80 backend:build: [7m75[0m             this.logger.error(`Error uploading object to S3: ${error.message}`);
+#18 19.80 backend:build: [7m  [0m [91m                                                                     ~~~~~~~[0m
+#18 19.80 backend:build: [96msrc/services/s3.service.ts[0m:[93m90[0m:[93m71[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type 'unknown'.
+#18 19.80 backend:build: 
+#18 19.80 backend:build: [7m90[0m             this.logger.error(`Error deleting object from S3: ${error.message}`);
+#18 19.80 backend:build: [7m  [0m [91m                                                                      ~~~~~~~[0m
+#18 19.80 backend:build: [96msrc/services/s3.service.ts[0m:[93m109[0m:[93m76[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type 'unknown'.
+#18 19.80 backend:build: 
+#18 19.80 backend:build: [7m109[0m             this.logger.error(`Error getting object stats from S3: ${error.message}`);
+#18 19.80 backend:build: [7m   [0m [91m                                                                           ~~~~~~~[0m
+#18 19.80 backend:build: 
+#18 19.80 backend:build: Found 5 error(s).
+#18 19.80 backend:build: 
+#18 19.84 backend:build: npm error Lifecycle script `build` failed with error:
+#18 19.84 backend:build: npm error code 1
+#18 19.84 backend:build: npm error path /app/apps/backend
+#18 19.84 backend:build: npm error workspace backend@0.0.1
+#18 19.84 backend:build: npm error location /app/apps/backend
+#18 19.85 backend:build: npm error command failed
+#18 19.85 backend:build: npm error command sh -c nest build
+#18 19.86 backend:build: ERROR: command finished with error: command (/app/apps/backend) /usr/local/bin/npm run build exited (1)
+#18 19.86 backend#build: command (/app/apps/backend) /usr/local/bin/npm run build exited (1)
+#18 19.86 
+#18 19.86  Tasks:    1 successful, 2 total
+#18 19.86 Cached:    1 cached, 2 total
+#18 19.86   Time:    10.611s 
+#18 19.86 Failed:    backend#build
+#18 19.86 
+#18 19.87  ERROR  run failed: command  exited (1)
+#18 ERROR: process "/bin/sh -c npx turbo run build --filter=@repo/shared-types && npx turbo run build --filter=backend... --no-cache" did not complete successfully: exit code: 1
+------
+ > [builder 8/8] RUN npx turbo run build --filter=@repo/shared-types && npx turbo run build --filter=backend... --no-cache:
+19.85 backend:build: npm error command sh -c nest build
+19.86 backend:build: ERROR: command finished with error: command (/app/apps/backend) /usr/local/bin/npm run build exited (1)
+19.86 backend#build: command (/app/apps/backend) /usr/local/bin/npm run build exited (1)
+19.86 
+19.86  Tasks:    1 successful, 2 total
+19.86 Cached:    1 cached, 2 total
+19.86   Time:    10.611s 
+19.86 Failed:    backend#build
+19.86 
+19.87  ERROR  run failed: command  exited (1)
+------
+backend.Dockerfile:21
+
+--------------------
+
+  19 |     # Ensure prisma 
+generate runs before build 
+and targets the right engine
+
+  20 |     RUN cd 
+apps/backend && npx prisma 
+generate
+
+  21 | >>> RUN npx turbo 
+run build 
+--filter=@repo/shared-types 
+&& npx turbo run build 
+--filter=backend... 
+--no-cache
+
+  22 |     
+
+  23 |     # Runner
+
+--------------------
+
+failed to solve: process 
+"/bin/sh -c npx turbo run 
+build 
+--filter=@repo/shared-types 
+&& npx turbo run build 
+--filter=backend... 
+--no-cache" did not 
+complete successfully: exit 
+code: 1
+
+
