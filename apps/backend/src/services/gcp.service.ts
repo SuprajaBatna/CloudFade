@@ -2,6 +2,8 @@ import { Injectable, Logger } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { Storage } from '@google-cloud/storage';
 import { FileInfo, CloudProvider } from '@repo/shared-types';
+import { existsSync } from 'fs';
+import { isAbsolute, resolve } from 'path';
 
 @Injectable()
 export class GcpService {
@@ -11,7 +13,17 @@ export class GcpService {
 
     constructor(private configService: ConfigService) {
         const projectId = this.configService.get<string>('GCP_PROJECT_ID');
-        const keyFilename = this.configService.get<string>('GCP_KEY_FILENAME');
+        const configuredCredentialPath =
+            this.configService.get<string>('GCP_KEY_FILENAME') ||
+            this.configService.get<string>('GOOGLE_APPLICATION_CREDENTIALS');
+
+        let keyFilename = configuredCredentialPath;
+        if (configuredCredentialPath && !isAbsolute(configuredCredentialPath)) {
+            const fromCwd = resolve(process.cwd(), configuredCredentialPath);
+            const fromBackendRoot = resolve(process.cwd(), 'apps/backend', configuredCredentialPath);
+            keyFilename = existsSync(fromCwd) ? fromCwd : fromBackendRoot;
+        }
+
         this.bucketName = this.configService.get<string>('GCP_BUCKET_NAME');
 
         this.storage = new Storage({

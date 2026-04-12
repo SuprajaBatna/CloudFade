@@ -8,6 +8,7 @@ export default function UserStorage() {
     const { user } = useAuth();
     const [approvalsCount, setApprovalsCount] = useState(0);
     const [files, setFiles] = useState<FileMetadata[]>([]);
+    const [filesError, setFilesError] = useState<string | null>(null);
     const [loading, setLoading] = useState(true);
     const [uploading, setUploading] = useState(false);
     const [selectedProvider, setSelectedProvider] = useState<string>('ALL');
@@ -18,6 +19,7 @@ export default function UserStorage() {
 
     const fetchData = async () => {
         setLoading(true);
+        setFilesError(null);
         try {
             // Fetch files (critical)
             try {
@@ -26,6 +28,9 @@ export default function UserStorage() {
                 setFiles(s3Files);
             } catch (fileError) {
                 console.error('Failed to fetch files:', fileError);
+                setFiles([]);
+                const errorMessage = (fileError as any)?.response?.data?.message || (fileError as Error)?.message || 'Failed to fetch files from selected provider(s).';
+                setFilesError(Array.isArray(errorMessage) ? errorMessage.join(', ') : errorMessage);
             }
 
             // Fetch approvals (optional, roles-dependent)
@@ -151,6 +156,11 @@ export default function UserStorage() {
                     </div>
                 </div>
                 <div className="space-y-4">
+                    {filesError && (
+                        <div className="p-3 rounded-xl border border-red-500/20 bg-red-500/10 text-red-300 text-sm">
+                            {filesError}
+                        </div>
+                    )}
                     {loading ? (
                         <div className="flex justify-center p-8">
                             <Loader2 className="w-8 h-8 animate-spin text-blue-500" />

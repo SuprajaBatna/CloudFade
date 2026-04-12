@@ -56,18 +56,30 @@ export class FilesService {
 
     async listAllFiles() {
         const providers = [CloudProvider.AWS, CloudProvider.GCP, CloudProvider.AZURE];
+        const providerErrors: Record<string, string> = {};
         const allFilesPromises = providers.map(async (provider) => {
             try {
                 return await this.listFiles(provider);
             } catch (error) {
-                this.logger.warn(`Failed to fetch files from ${provider}: ${(error as Error).message}`);
+                const message = (error as Error).message;
+                providerErrors[provider] = message;
+                this.logger.warn(`Failed to fetch files from ${provider}: ${message}`);
                 return []; // Return empty array for failed provider
             }
         });
         
         const allFilesArrays = await Promise.all(allFilesPromises);
         // Flatten all arrays into one
-        return allFilesArrays.flat();
+        const allFiles = allFilesArrays.flat();
+
+        if (allFiles.length === 0 && Object.keys(providerErrors).length > 0) {
+            const details = Object.entries(providerErrors)
+                .map(([provider, message]) => `${provider}: ${message}`)
+                .join(' | ');
+            throw new Error(`Unable to fetch files from cloud providers. ${details}`);
+        }
+
+        return allFiles;
     }
 
     async uploadFile(userId: string, file: any, expiryDate?: Date, provider: CloudProvider = CloudProvider.AWS) {
